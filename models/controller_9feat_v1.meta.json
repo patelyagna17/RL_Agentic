@@ -1,0 +1,2 @@
+{"obs_dim":9,"max_steps":6,"net_pi":[128,64],"net_v":[128,64],
+ "actions":["researcher","synthesizer","ask_clarify","summarize","stop"]}

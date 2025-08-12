@@ -1,0 +1,10 @@
+{
+  "step0": {
+    "researcher": 200
+  },
+  "all_steps": {
+    "researcher": 646,
+    "synthesizer": 548,
+    "ask_clarify": 6
+  }
+}

@@ -1,0 +1,19 @@
+Project: PPO Controller for TinyEnv (9-feature state)
+
+Repo artifact: takehome_rl_agentic.zip
+Checksum (SHA256): d7b494266c3076340ff6a00882ef7ac591e40a9d8c5c0d5a5f958ba28e5cdb01
+
+How to run:
+  bash submit/run_eval.sh 50
+  # or:
+  python3 submit/code/eval.py --ckpt submit/models/controller_9feat_v1.pt --episodes 50
+
+Expected output:
+  greedy-success@50: ~49/50
+
+Contents:
+  submit/code/train_ppo.py         (training script)
+  submit/code/eval.py              (evaluation script)
+  submit/models/controller_9feat_v1.pt
+  submit/artifacts/{results.csv, learning_curve.png, demo_trace.txt, eval_summary.txt, meta.json}
+  submit/README.md, submit/LICENSE, submit/run_eval.sh

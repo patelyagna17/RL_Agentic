@@ -1,0 +1,45 @@
+
+Episode 1
+ t=1 researcher   r=+0.28 hits=2 cites=0
+ t=2 synthesizer  r=+1.78 hits=2 cites=1
+ t=3 researcher   r=-0.57 hits=5 cites=1
+ t=4 researcher   r=-0.87 hits=7 cites=1
+ t=5 researcher   r=-1.02 hits=8 cites=1
+ t=6 synthesizer  r=-0.97 hits=8 cites=1
+ done: ✅ success
+
+Episode 2
+ t=1 researcher   r=+0.13 hits=1 cites=0
+ t=2 synthesizer  r=+0.38 hits=1 cites=1
+ t=3 researcher   r=+0.13 hits=2 cites=1
+ t=4 synthesizer  r=-0.97 hits=2 cites=1
+ t=5 researcher   r=-0.87 hits=3 cites=1
+ t=6 synthesizer  r=-0.97 hits=3 cites=1
+ done: ✅ success
+
+Episode 3
+ t=1 researcher   r=+0.13 hits=1 cites=0
+ t=2 synthesizer  r=+0.38 hits=1 cites=1
+ t=3 researcher   r=+0.13 hits=2 cites=1
+ t=4 synthesizer  r=-0.97 hits=2 cites=1
+ t=5 researcher   r=-0.87 hits=3 cites=1
+ t=6 synthesizer  r=-0.97 hits=3 cites=1
+ done: ✅ success
+
+Episode 4
+ t=1 researcher   r=+0.28 hits=2 cites=0
+ t=2 synthesizer  r=+1.78 hits=2 cites=1
+ t=3 researcher   r=-0.72 hits=4 cites=1
+ t=4 synthesizer  r=-0.97 hits=4 cites=1
+ t=5 researcher   r=-0.72 hits=6 cites=1
+ t=6 synthesizer  r=-0.97 hits=6 cites=1
+ done: ✅ success
+
+Episode 5
+ t=1 researcher   r=+0.13 hits=1 cites=0
+ t=2 synthesizer  r=+0.38 hits=1 cites=1
+ t=3 researcher   r=+0.28 hits=3 cites=1
+ t=4 synthesizer  r=-0.97 hits=3 cites=1
+ t=5 researcher   r=-0.72 hits=5 cites=1
+ t=6 synthesizer  r=-0.97 hits=5 cites=1
+ done: ✅ success

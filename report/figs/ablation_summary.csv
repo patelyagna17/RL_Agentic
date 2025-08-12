@@ -1,0 +1,10 @@
+experiment,final_success_%
+ppo_dqn_ent0.01_lr1e-4,100.0
+ppo_dqn_ent0.03_lr1e-4,100.0
+ppo_dqn_ent0.05_lr1e-4,100.0
+ablate_dqn_off,98.0
+ablate_entropy_cos,98.0
+ablate_feat9_off,98.0
+ppo_dqn_ent0.01_lr3e-4,98.0
+ppo_dqn_ent0.03_lr3e-4,98.0
+ppo_dqn_ent0.05_lr3e-4,98.0

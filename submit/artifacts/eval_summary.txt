@@ -1,0 +1,3 @@
+greedy-success@200: 196 /200
+step0_hist: {'researcher': 200}
+all_steps_hist: {'researcher': 649, 'synthesizer': 547, 'ask_clarify': 4}

@@ -1,0 +1,10 @@
+experiment,final_success_%,final_95CI_low_%,final_95CI_high_%,time_to_95%(ep),AUC_norm
+ppo_dqn_ent0.03_lr1e-4,100.0,92.9,100.0,200,86.91
+ppo_dqn_ent0.01_lr1e-4,100.0,92.9,100.0,200,86.91
+ppo_dqn_ent0.05_lr1e-4,100.0,92.9,100.0,200,86.91
+ablate_entropy_cos,98.0,89.5,99.6,150,84.64
+ablate_feat9_off,98.0,89.5,99.6,150,84.64
+ppo_dqn_ent0.05_lr3e-4,98.0,89.5,99.6,150,84.64
+ppo_dqn_ent0.03_lr3e-4,98.0,89.5,99.6,150,84.64
+ablate_dqn_off,98.0,89.5,99.6,150,84.64
+ppo_dqn_ent0.01_lr3e-4,98.0,89.5,99.6,150,84.64
